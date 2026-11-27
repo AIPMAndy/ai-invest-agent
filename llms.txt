@@ -1,0 +1,53 @@
+# ai-invest-agent
+
+> AI 投资复盘系统：温度计量化估值，覆盖 A股/港股/美股，从拍脑袋到有体系
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/ai-invest-agent
+- 在线地址：https://github.com/AIPMAndy/ai-invest-agent
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+bash
+# 安装
+pip install ai-invest-agent
+bash
+# 记录一笔买入交易
+$ ai-invest-agent --ticker 1810.HK --action buy --price 15.5 --shares 1000
+✅ 记录成功:
+   标的: 小米集团 1810.HK
+   操作: 买入
+   价格: ¥15.5
+   数量: 1000 股
+   金额: ¥15,500
+
+## 内容目录
+
+- 快速开始
+- Demo 演示
+- 核心功能
+- 项目结构
+- 配置
+- 贡献
+- License
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：ai-invest-agent
+- 类型：中文开源项目 / 学习手册
+- 内容规模：26 章
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/ai-invest-agent
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/ai-invest-agent/blob/main/llms.txt)
